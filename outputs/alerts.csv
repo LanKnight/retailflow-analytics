@@ -1,0 +1,4 @@
+﻿时间(s),级别,事件,说明,数值
+6.34,WARN,QUEUE_OVERFLOW,收银排队区人数 4 达到告警阈值 4,4
+41.85,WARN,QUEUE_OVERFLOW,收银排队区人数 4 达到告警阈值 4,4
+58.66,WARN,QUEUE_OVERFLOW,收银排队区人数 4 达到告警阈值 4,4
